@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Order System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Restaurant Order</h1>
+    <div id="orderForm">
+        <h2>Food Items</h2>
+        <button class="item" data-item="salad">Salad</button>
+        <button class="item" data-item="sandwich1">Sandwich</button>
+        <button class="item" data-item="snack">Snack</button>
+        <button class="item" data-item="dessert">Dessert</button>
+        <button class="item" data-item="hamburger">Hamburger</button>
+        <button class="item" data-item="bacon_eggs">Bacon and Eggs</button>
+        <button class="item" data-item="soup">Soup</button>
+        <button class="item" data-item="spaghetti">Spaghetti</button>
+        <button class="item" data-item="sandwich2">Sandwich</button>
+        <button class="item" data-item="cheese">Cheese</button>
+
+        <h2>Drinks</h2>
+        <button class="item" data-item="coca_cola">Coca Cola</button>
+        <button class="item" data-item="coffee">Coffee</button>
+        <button class="item" data-item="tea">Tea</button>
+        <button class="item" data-item="water">Water</button>
+        <button class="item" data-item="juice">Juice</button>
+        <button class="item" data-item="milk">Milk</button>
+        <button class="item" data-item="soda">Soda</button>
+        <button class="item" data-item="lemonade">Lemonade</button>
+        <button class="item" data-item="iced_tea">Iced Tea</button>
+        <button class="item" data-item="hot_chocolate">Hot Chocolate</button>
+
+        <button id="submitOrder">Submit Order</button>
+    </div>
+    <div id="awaiting" style="display:none;">
+        <p>Order is awaiting</p>
+        <button id="markReady">Mark as Ready</button>
+    </div>
+    <div id="orderSummary"></div>
+    <button id="newOrder" style="display:none; margin-top:20px;">Start New Order</button>
+    <script src="script.js"></script>
+</body>
+</html>
